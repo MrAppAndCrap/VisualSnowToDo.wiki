@@ -23,5 +23,5 @@ Include links to:
 i.e. tell their friends and family, donate to xyz."
 "The subreddit growth is amazing, but the key to a treatment is still research which needs money"
 
-I love you all, please try not to worry - CQ.
+ - CQ.
 You're not alone. 
