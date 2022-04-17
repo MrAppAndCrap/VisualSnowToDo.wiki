@@ -8,11 +8,14 @@ To do:
 Write a mental health doc for the community. 
 The goal would be to stop members worrying or paying too much to their Visual Snow and content. 
 
-**Include links to: **
-**mind maybe **
-**suicide lines**
-**mindfulness practices**
-**why not to obsesses etc **
+Include links to:
+
+* mind maybe 
+* suicide lines
+* mindfulness practices
+* directing attention to positives and things within your control
+* sources that outline why not to obsesses 
+* Clarify that the research will be being done in the back ground while they apply these resources & techniques 
 
 **Work On "Boomclaw's" suggestion** — 14/04/2022
 
