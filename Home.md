@@ -1,12 +1,12 @@
 Welcome to the VisualSnowToDo wiki!
 
-I'm just using this to oragnise any changes and keep track of future changes for the Visual Snow Community / Reddit  & Youtube channel.
+I'm just using this to oraganise any changes and keep track of future changes for the Visual Snow Community / Reddit  & Youtube channel.
 If you find it you can track it as well I guess.
 
 To do: 
 
-Write a mental health doc for the community. 
-The goal would be to stop members worrying or paying too much to their Visual Snow and content. 
+**Write a mental health doc for the community. **
+**The goal would be to stop members worrying or paying too much to their Visual Snow and content. **
 
 Include links to:
 
