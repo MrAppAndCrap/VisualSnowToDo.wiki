@@ -5,8 +5,8 @@ If you find it you can track it as well I guess.
 
 To do: 
 
-### **Write a mental health doc for the community. **
-### **The goal would be to stop members worrying or paying too much to their Visual Snow and content. **
+# ### **Write a mental health doc for the community. **
+# ### **The goal would be to stop members worrying or paying too much to their Visual Snow and content. **
 
 Include links to:
 
